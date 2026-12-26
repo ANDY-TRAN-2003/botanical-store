@@ -1,4 +1,0 @@
-User-agent: *
-Disallow: /tai-khoan
-Disallow: /thanh-toan
-Disallow: /quan-tri
