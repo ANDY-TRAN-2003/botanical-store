@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@theme {
+  --color-paper: #F8FAF6;
+  --color-soft: #EAF2E7;
+  --color-sage: #A6B68C;
+  --color-olive: #7D925F;
+  --color-leaf: #477A35;
+  --color-forest: #294A2D;
+  --color-ink: #292F28;
+  --color-mist: #F1F3EF;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Manrope", system-ui, sans-serif;
+}
+@layer base {
+  body { @apply bg-white text-ink font-sans antialiased; }
+  h1, h2, h3 { @apply font-display tracking-tight; }
+  button, a { @apply cursor-pointer; }
+  :focus-visible { outline: 2px solid var(--color-leaf); outline-offset: 2px; }
+}
+@utility wrap { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+@utility btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-6 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-45; }
+@utility btn-primary { @apply btn bg-leaf text-white enabled:hover:bg-forest; }
+@utility btn-outline { @apply btn border border-leaf text-leaf enabled:hover:bg-soft; }
+@utility field { @apply min-h-11 w-full rounded-xl border border-sage/50 bg-white px-4 py-2 text-sm; }
+@utility card { @apply rounded-2xl border border-mist bg-white; }
+@utility notice { @apply rounded-xl bg-soft p-4 text-sm text-forest; }
